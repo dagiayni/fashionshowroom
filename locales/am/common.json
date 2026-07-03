@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "home": "መነሻ",
+    "products": "ምርቶች",
+    "collections": "ስብስቦች",
+    "lookbooks": "ሉክቡክ",
+    "stories": "ታሪኮች",
+    "outfits": "አልባሳት",
+    "favorites": "ተወዳጆች",
+    "contact": "ያግኙን"
+  },
+  "hero": {
+    "discover": "ያግኙ",
+    "explore": "ስብስቡን ይመልከቱ",
+    "newSeason": "አዲስ ወቅት",
+    "viewAll": "ሁሉንም ይመልከቱ"
+  },
+  "sections": {
+    "fashionStories": "የፋሽን ታሪኮች",
+    "fashionStoriesSubtitle": "የተመረጡ የስታይል እና ውበት ጊዜያት",
+    "featuredCollections": "ተለይተው የቀረቡ ስብስቦች",
+    "featuredCollectionsSubtitle": "ለእያንዳንዱ አጋጣሚ የተመረጡ ስብስቦች",
+    "featuredProducts": "ተለይተው የቀረቡ ምርቶች",
+    "featuredProductsSubtitle": "ከቅርብ ጊዜ ምርቶቻችን የተመረጡ",
+    "trendingNow": "አሁን ተወዳጅ",
+    "trendingNowSubtitle": "በዚህ ወቅት በጣም የተወደዱ ምርቶች",
+    "completeOutfits": "ሙሉ ሉክ",
+    "completeOutfitsSubtitle": "ለእያንዳንዱ አጋጣሚ በብቃት የተዘጋጁ ልብሶች",
+    "lookbooks": "ሉክቡክ",
+    "lookbooksSubtitle": "ሊመረመሩ የሚገባቸው የአርትዖት ፋሽን ታሪኮች",
+    "moodBoards": "ተመስጦ",
+    "moodBoardsSubtitle": "ስታይልዎን የሚያነቃቁ ምስላዊ ታሪኮች",
+    "aboutBoutique": "ስለ ቡቲኩ",
+    "visitUs": "ይጎብኙን"
+  },
+  "product": {
+    "quickView": "በፍጥነት ይመልከቱ",
+    "addToFavorites": "ወደ ተወዳጆች ያክሉ",
+    "removeFromFavorites": "ከተወዳጆች ያስወግዱ",
+    "material": "ማቴሪያል",
+    "careInstructions": "የእንክብካቤ መመሪያ",
+    "sizes": "ያሉ ልክዎች",
+    "colors": "ያሉ ቀለሞች",
+    "styleWith": "ከዚህ ጋር ይለብሱ",
+    "similarProducts": "ሊወዱት ይችላሉ",
+    "featured": "ተለይቶ የቀረበ",
+    "new": "አዲስ",
+    "trending": "ተወዳጅ",
+    "viewDetails": "ዝርዝር ይመልከቱ"
+  },
+  "actions": {
+    "callBoutique": "ቡቲኩን ይደውሉ",
+    "whatsappBoutique": "ዋትስአፕ",
+    "telegramBoutique": "ቴሌግራም",
+    "visitBoutique": "መደብሩን ይጎብኙ",
+    "sendInquiry": "ጥያቄ ይላኩ",
+    "viewMore": "ተጨማሪ ይመልከቱ",
+    "seeAll": "ሁሉንም ይመልከቱ",
+    "backToTop": "ወደ ላይ ተመለስ"
+  },
+  "filters": {
+    "all": "ሁሉም",
+    "category": "ምድብ",
+    "collection": "ስብስብ",
+    "size": "ልክ",
+    "color": "ቀለም",
+    "price": "ዋጋ",
+    "availability": "ያለ",
+    "sortBy": "ደርድር",
+    "newest": "አዲስ",
+    "trending": "ተወዳጅ",
+    "mostViewed": "ብዙ የተመለከተ",
+    "priceLowHigh": "ዋጋ: ከዝቅ ወደ ከፍ",
+    "priceHighLow": "ዋጋ: ከከፍ ወደ ዝቅ",
+    "search": "ምርቶችን ይፈልጉ...",
+    "noResults": "ምንም ምርት አልተገኘም",
+    "gridView": "ፍርግርግ ዕይታ",
+    "masonryView": "ማሶንሪ ዕይታ",
+    "listView": "ዝርዝር ዕይታ"
+  },
+  "footer": {
+    "followUs": "ይከተሉን",
+    "quickLinks": "ፈጣን ማገናኛዎች",
+    "customerCare": "የደንበኛ እንክብካቤ",
+    "newsletter": "ጋዜጣ",
+    "newsletterPlaceholder": "ኢሜልዎን ያስገቡ",
+    "subscribe": "ይመዝገቡ",
+    "allRightsReserved": "ሁሉም መብቶች የተጠበቁ ናቸው",
+    "poweredBy": "በFashion Showroom የተጎላበተ"
+  },
+  "theme": {
+    "light": "ብርሃን ሁነታ",
+    "dark": "ጨለማ ሁነታ"
+  },
+  "language": {
+    "en": "English",
+    "am": "አማርኛ",
+    "om": "Afaan Oromo"
+  },
+  "common": {
+    "loading": "እየጫነ ነው...",
+    "error": "ችግር ተፈጥሯል",
+    "retry": "እንደገና ሞክር",
+    "close": "ዝጋ",
+    "menu": "ምናሌ",
+    "currency": "ብር"
+  }
+}

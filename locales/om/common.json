@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "home": "Fuula Jalqabaa",
+    "products": "Oomishaalee",
+    "collections": "Kuusaalee",
+    "lookbooks": "Lookbook",
+    "stories": "Seenalee",
+    "outfits": "Uffatalee",
+    "favorites": "Jaallatamoo",
+    "contact": "Nu Quunnamaa"
+  },
+  "hero": {
+    "discover": "Argadhu",
+    "explore": "Kuusa Ilaalaa",
+    "newSeason": "Waqtii Haaraa",
+    "viewAll": "Hunda Ilaalaa"
+  },
+  "sections": {
+    "fashionStories": "Seenaa Faashinii",
+    "fashionStoriesSubtitle": "Yeroo miidhagina fi bareeddina filataman",
+    "featuredCollections": "Kuusaalee Filataman",
+    "featuredCollectionsSubtitle": "Carraa hundaaf kuusaalee filataman",
+    "featuredProducts": "Oomishaalee Filataman",
+    "featuredProductsSubtitle": "Oomishaalee haaraa keenyaa irraa filataman",
+    "trendingNow": "Amma Jaallatamaa",
+    "trendingNowSubtitle": "Waqtii kanatti oomishaalee baay'ee jaallataman",
+    "completeOutfits": "Ilaalcha Guutuu",
+    "completeOutfitsSubtitle": "Carraa hundaaf ogeeyyiin kan qophaa'an uffatalee",
+    "lookbooks": "Lookbook",
+    "lookbooksSubtitle": "Seenaalee faashinii editooriyaalii qorachuuf ga'an",
+    "moodBoards": "Kakka'umsa",
+    "moodBoardsSubtitle": "Seenalee mul'ataa istayilii keessan kakaasan",
+    "aboutBoutique": "Waa'ee Dukkaana",
+    "visitUs": "Nu Daawwadhaa"
+  },
+  "product": {
+    "quickView": "Dafqaan Ilaalaa",
+    "addToFavorites": "Jaallatamoo tti Dabali",
+    "removeFromFavorites": "Jaallatamoo irraa Haqi",
+    "material": "Meeshaa",
+    "careInstructions": "Qajeelfama Kunuunsa",
+    "sizes": "Safara Jiran",
+    "colors": "Halluu Jiran",
+    "styleWith": "Kanaan Wajjin Uffadhaa",
+    "similarProducts": "Kana Jaalachuu Dandeessu",
+    "featured": "Filatamaa",
+    "new": "Haaraa",
+    "trending": "Jaallatamaa",
+    "viewDetails": "Bal'inaan Ilaalaa"
+  },
+  "actions": {
+    "callBoutique": "Dukkaana Bilbilaa",
+    "whatsappBoutique": "WhatsApp",
+    "telegramBoutique": "Telegram",
+    "visitBoutique": "Dukkaana Daawwadhaa",
+    "sendInquiry": "Gaaffii Ergaa",
+    "viewMore": "Dabalataan Ilaalaa",
+    "seeAll": "Hunda Ilaalaa",
+    "backToTop": "Gara Gubbaa Deebi'i"
+  },
+  "filters": {
+    "all": "Hunda",
+    "category": "Ramaddii",
+    "collection": "Kuusa",
+    "size": "Safara",
+    "color": "Halluu",
+    "price": "Gatii",
+    "availability": "Argama",
+    "sortBy": "Tartiibaan",
+    "newest": "Haaraa",
+    "trending": "Jaallatamaa",
+    "mostViewed": "Baay'ee Ilaalame",
+    "priceLowHigh": "Gatii: Gad irraa Ol",
+    "priceHighLow": "Gatii: Ol irraa Gad",
+    "search": "Oomishaalee barbaadi...",
+    "noResults": "Oomishni hin argamne",
+    "gridView": "Ilaalcha Saaphana",
+    "masonryView": "Ilaalcha Masonry",
+    "listView": "Ilaalcha Tarree"
+  },
+  "footer": {
+    "followUs": "Nu Hordofaa",
+    "quickLinks": "Geessituu Ariifataa",
+    "customerCare": "Tajaajila Maamilaa",
+    "newsletter": "Beeksisa",
+    "newsletterPlaceholder": "Imeelii keessan galchaa",
+    "subscribe": "Galmaa'aa",
+    "allRightsReserved": "Mirgi Hundi Kan Eegame",
+    "poweredBy": "Fashion Showroom dhaan kan deeggarame"
+  },
+  "theme": {
+    "light": "Haala Ifaa",
+    "dark": "Haala Dukkana"
+  },
+  "language": {
+    "en": "English",
+    "am": "አማርኛ",
+    "om": "Afaan Oromo"
+  },
+  "common": {
+    "loading": "Fe'aa jira...",
+    "error": "Rakkoon uumame",
+    "retry": "Irra deebi'ii yaali",
+    "close": "Cufi",
+    "menu": "Baafata",
+    "currency": "ETB"
+  }
+}

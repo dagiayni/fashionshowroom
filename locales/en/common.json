@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "collections": "Collections",
+    "lookbooks": "Lookbooks",
+    "stories": "Stories",
+    "outfits": "Outfits",
+    "favorites": "Favorites",
+    "contact": "Contact"
+  },
+  "hero": {
+    "discover": "Discover",
+    "explore": "Explore Collection",
+    "newSeason": "New Season",
+    "viewAll": "View All"
+  },
+  "sections": {
+    "fashionStories": "Fashion Stories",
+    "fashionStoriesSubtitle": "Curated moments of style and elegance",
+    "featuredCollections": "Featured Collections",
+    "featuredCollectionsSubtitle": "Curated selections for every occasion",
+    "featuredProducts": "Featured Products",
+    "featuredProductsSubtitle": "Handpicked pieces from our latest arrivals",
+    "trendingNow": "Trending Now",
+    "trendingNowSubtitle": "Most loved pieces this season",
+    "completeOutfits": "Complete the Look",
+    "completeOutfitsSubtitle": "Expertly styled ensembles for every occasion",
+    "lookbooks": "Lookbooks",
+    "lookbooksSubtitle": "Editorial fashion stories worth exploring",
+    "moodBoards": "Inspiration",
+    "moodBoardsSubtitle": "Visual stories that inspire your style",
+    "aboutBoutique": "About the Boutique",
+    "visitUs": "Visit Us"
+  },
+  "product": {
+    "quickView": "Quick View",
+    "addToFavorites": "Add to Favorites",
+    "removeFromFavorites": "Remove from Favorites",
+    "material": "Material",
+    "careInstructions": "Care Instructions",
+    "sizes": "Available Sizes",
+    "colors": "Available Colors",
+    "styleWith": "Style With",
+    "similarProducts": "You May Also Like",
+    "featured": "Featured",
+    "new": "New",
+    "trending": "Trending",
+    "viewDetails": "View Details"
+  },
+  "actions": {
+    "callBoutique": "Call Boutique",
+    "whatsappBoutique": "WhatsApp",
+    "telegramBoutique": "Telegram",
+    "visitBoutique": "Visit Store",
+    "sendInquiry": "Send Inquiry",
+    "viewMore": "View More",
+    "seeAll": "See All",
+    "backToTop": "Back to Top"
+  },
+  "filters": {
+    "all": "All",
+    "category": "Category",
+    "collection": "Collection",
+    "size": "Size",
+    "color": "Color",
+    "price": "Price",
+    "availability": "Availability",
+    "sortBy": "Sort By",
+    "newest": "Newest",
+    "trending": "Trending",
+    "mostViewed": "Most Viewed",
+    "priceLowHigh": "Price: Low to High",
+    "priceHighLow": "Price: High to Low",
+    "search": "Search products...",
+    "noResults": "No products found",
+    "gridView": "Grid View",
+    "masonryView": "Masonry View",
+    "listView": "List View"
+  },
+  "footer": {
+    "followUs": "Follow Us",
+    "quickLinks": "Quick Links",
+    "customerCare": "Customer Care",
+    "newsletter": "Newsletter",
+    "newsletterPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "allRightsReserved": "All Rights Reserved",
+    "poweredBy": "Powered by Fashion Showroom"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode"
+  },
+  "language": {
+    "en": "English",
+    "am": "አማርኛ",
+    "om": "Afaan Oromo"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "close": "Close",
+    "menu": "Menu",
+    "currency": "ETB"
+  }
+}
