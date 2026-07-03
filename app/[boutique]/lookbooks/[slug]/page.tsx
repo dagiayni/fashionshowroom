@@ -49,65 +49,34 @@ export default function LookbookDetailPage() {
       {/* Lookbook Layout */}
       <div className="luxury-container">
         <div className="space-y-16 md:space-y-32">
-          {lookbook.layouts.map((layout, index) => {
+          {lookbook.items.map((item, index) => {
             const isReversed = index % 2 !== 0;
+            const p1 = item.taggedProducts?.[0] ? demoProducts.find(p => p.id === item.taggedProducts![0]) : null;
+            const p2 = item.taggedProducts?.[1] ? demoProducts.find(p => p.id === item.taggedProducts![1]) : null;
             
-            if (layout.type === 'single') {
-              const product = layout.products?.[0] ? demoProducts.find(p => p.id === layout.products![0].id) : null;
-              return (
-                <div key={layout.id} className="relative">
-                  <AnimatedSection>
-                    <div className="aspect-[3/4] md:aspect-[16/9] overflow-hidden rounded-[var(--radius-lg)] relative">
-                      <img src={layout.image} alt="" className="w-full h-full object-cover" />
-                      {layout.caption && (
-                        <div className="absolute bottom-6 right-6 bg-black/60 backdrop-blur-md text-white p-4 max-w-sm rounded-[var(--radius-md)]">
-                          <p className="text-editorial">{layout.caption}</p>
-                        </div>
-                      )}
-                    </div>
-                  </AnimatedSection>
-                  {/* Floating Product Card */}
-                  {product && (
-                    <motion.div 
-                      className={`absolute -bottom-10 ${isReversed ? 'left-6 md:left-12' : 'right-6 md:right-12'} w-48 md:w-64 z-10`}
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ margin: '-100px' }}
-                    >
-                      <div className="glass-card-heavy p-2 rounded-[var(--radius-md)] shadow-xl">
-                        <ProductCard product={product} boutiqueSlug={boutiqueSlug} />
+            return (
+              <div key={item.id} className={`flex flex-col md:flex-row gap-8 items-center ${isReversed ? 'md:flex-row-reverse' : ''}`}>
+                <AnimatedSection direction={isReversed ? 'right' : 'left'} className="flex-1 w-full relative">
+                  <div className="aspect-[4/5] md:aspect-[3/4] overflow-hidden rounded-[var(--radius-lg)] relative">
+                    <img src={item.image} alt="" className="w-full h-full object-cover" />
+                    {item.caption && (
+                      <div className="absolute bottom-6 right-6 bg-black/60 backdrop-blur-md text-white p-4 max-w-sm rounded-[var(--radius-md)]">
+                        <p className="text-editorial">{item.caption}</p>
                       </div>
-                    </motion.div>
-                  )}
-                </div>
-              );
-            }
-
-            if (layout.type === 'split') {
-              const p1 = layout.products?.[0] ? demoProducts.find(p => p.id === layout.products![0].id) : null;
-              const p2 = layout.products?.[1] ? demoProducts.find(p => p.id === layout.products![1].id) : null;
-              return (
-                <div key={layout.id} className={`grid grid-cols-1 md:grid-cols-2 gap-8 items-center ${isReversed ? 'md:flex-row-reverse' : ''}`}>
-                  <AnimatedSection direction={isReversed ? 'right' : 'left'}>
-                    <div className="aspect-[4/5] overflow-hidden rounded-[var(--radius-lg)]">
-                      <img src={layout.image} alt="" className="w-full h-full object-cover" />
+                    )}
+                  </div>
+                </AnimatedSection>
+                
+                {(p1 || p2) && (
+                  <AnimatedSection direction={isReversed ? 'left' : 'right'} className="flex-1 w-full max-w-md mx-auto">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      {p1 && <ProductCard product={p1} boutiqueSlug={boutiqueSlug} />}
+                      {p2 && <ProductCard product={p2} boutiqueSlug={boutiqueSlug} />}
                     </div>
                   </AnimatedSection>
-                  <AnimatedSection direction={isReversed ? 'left' : 'right'}>
-                    <div className="flex flex-col justify-center max-w-md mx-auto h-full space-y-8">
-                      {layout.caption && (
-                        <p className="text-editorial text-2xl text-[var(--color-text-primary)]">{layout.caption}</p>
-                      )}
-                      <div className="grid grid-cols-2 gap-4">
-                        {p1 && <ProductCard product={p1} boutiqueSlug={boutiqueSlug} />}
-                        {p2 && <ProductCard product={p2} boutiqueSlug={boutiqueSlug} />}
-                      </div>
-                    </div>
-                  </AnimatedSection>
-                </div>
-              );
-            }
-            return null;
+                )}
+              </div>
+            );
           })}
         </div>
       </div>
